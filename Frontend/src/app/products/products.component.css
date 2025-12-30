@@ -1,0 +1,142 @@
+h1 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+#div1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap; 
+    margin-bottom: 30px;
+}
+
+#div1 button {
+    padding: 10px 20px;
+    border: none;
+    background-color:  #bf00ff;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+#div1 button:hover {
+    background-color: #bf00ff
+}
+
+#div1 input[type='search'] {
+    padding: 8px 12px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.div2 {
+    width: 400px; 
+    max-width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    background-color: rgb(239, 156, 183);
+}
+
+.div2 label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.div2 input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+
+.div2 button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.div2 button:nth-child(1) {
+    background-color: #28a745; 
+    color: white;
+}
+
+.div2 button:nth-child(1):hover {
+    background-color: #218838;
+}
+
+.div2 button:nth-child(2) {
+    background-color: #dc3545; 
+    color: white;
+}
+
+.div2 button:nth-child(2):hover {
+    background-color: #c82333;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-family: Arial, sans-serif;
+}
+
+th, td {
+    padding: 12px 8px;
+    border: 1px solid #2b1616;
+    text-align: left;
+}
+
+th {
+    background-color: #bf00ff;
+    color: white;
+}
+
+
+td button {
+    padding: 5px 10px;
+    margin-right: 5px;
+    border-radius: 5px;
+    border: none;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+td button:first-child {
+    background-color: #ffc107; 
+    color: white;
+    width: 85%;
+}
+
+td button:first-child:hover {
+    background-color: #e0a800;
+}
+
+td button:last-child {
+    background-color: #dc3545; 
+    color: white;
+}
+
+td button:last-child:hover {
+    background-color: #c82333;
+}
+
+

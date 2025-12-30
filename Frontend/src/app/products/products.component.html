@@ -1,0 +1,75 @@
+<h1>Product Inventory Management System</h1>
+<div id="div1">
+  <button (click)="show()">Add Product</button>
+  <button (click)="showupdate()">Update / Delete Products</button>
+  <button (click)="view()">View Products</button>
+</div>
+
+<div class="div2" *ngIf="showadd">
+  <h3>{{ isEdit ? 'Edit Product' : 'Add Product' }}</h3>
+
+  <label>Product Code :</label><br>
+  <input type="text" [(ngModel)]="prod.code"><br><br>
+
+  <label>Product Name :</label><br>
+  <input type="text" [(ngModel)]="prod.name"><br><br>
+
+  <label>Product Category :</label><br>
+  <input type="text" [(ngModel)]="prod.category"><br><br>
+
+  <label>Product Price :</label><br>
+  <input type="number" [(ngModel)]="prod.price"><br><br>
+
+  <button *ngIf="!isEdit" (click)="addproduct()">Add</button>
+  <button *ngIf="isEdit" (click)="updateProduct()">Update</button>
+  <button (click)="hide()">Cancel</button>
+</div>
+<div class="div2" *ngIf="showup">
+  <h3>Products List</h3>
+
+  <table border="1" cellpadding="10" cellspacing="0" *ngIf="products.length > 0">
+    <thead>
+      <tr>
+        <th>Code</th>
+        <th>Name</th>
+        <th>Category</th>
+        <th>Price</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let p of products">
+        <td>{{ p.code }}</td>
+        <td>{{ p.name }}</td>
+        <td>{{ p.category }}</td>
+        <td>{{ p.price }}</td>
+        <td>
+          <button (click)="editProduct(p)">Edit</button>
+          <button (click)="deleteProduct(p.id)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="div2" *ngIf="views">
+  <table border="1" cellpadding="10" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Code</th>
+        <th>Name</th>
+        <th>Category</th>
+        <th>Price</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let p of products">
+        <td>{{ p.code }}</td>
+        <td>{{ p.name }}</td>
+        <td>{{ p.category }}</td>
+        <td>{{ p.price }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
